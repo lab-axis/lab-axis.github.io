@@ -8,8 +8,8 @@
         "ko": "류하승 학부생, Scientific Reports에 공동 제1저자 논문 게재 확정"
       },
       "body": {
-        "en": "Congratulations to undergraduate student Haseung Ryu on the acceptance of his co-first-author paper, “Conditional Utility of LLM-Generated Data Augmentation for Binary Sentiment Classification Across Multiple Languages,” in Scientific Reports, a Nature Portfolio journal. Conducted in collaboration with Samsung Electronics and Birkbeck, University of London, the study evaluates LLM-generated data augmentation across five languages, showing that its benefits are dataset-dependent and that selective, validation-gated augmentation can offer limited gains when labeled data are scarce.",
-        "ko": "류하승 학부생이 공동 제1저자로 참여한 “Conditional Utility of LLM-Generated Data Augmentation for Binary Sentiment Classification Across Multiple Languages” 논문이 Nature Portfolio의 국제학술지 Scientific Reports에 게재 확정되었습니다. 삼성전자 및 런던대학교 버크벡과 공동으로 수행한 이 연구는 5개 언어를 대상으로 LLM 생성 데이터 증강의 효과를 검증하고, 그 효과가 데이터셋에 따라 달라지며 라벨링된 데이터가 부족한 상황에서 검증 기반의 선택적 증강이 제한적인 성능 향상에 기여할 수 있음을 확인했습니다. 진심으로 축하합니다."
+        "en": "Congratulations to undergraduate student Haseung Ryu on the acceptance of his co-first-author paper, “Conditional Utility of LLM-Generated Data Augmentation for Binary Sentiment Classification Across Multiple Languages,” in Scientific Reports, a Nature Portfolio journal. Conducted in collaboration with Samsung Electronics and University of London, the study evaluates LLM-generated data augmentation across five languages, showing that its benefits are dataset-dependent and that selective, validation-gated augmentation can offer limited gains when labeled data are scarce.",
+        "ko": "류하승 학부생이 공동 제1저자로 참여한 “Conditional Utility of LLM-Generated Data Augmentation for Binary Sentiment Classification Across Multiple Languages” 논문이 Nature Portfolio의 국제학술지 Scientific Reports에 게재 확정되었습니다. 삼성전자 및 런던대학교과 공동으로 수행한 이 연구는 5개 언어를 대상으로 LLM 생성 데이터 증강의 효과를 검증하고, 그 효과가 데이터셋에 따라 달라지며 라벨링된 데이터가 부족한 상황에서 검증 기반의 선택적 증강이 제한적인 성능 향상에 기여할 수 있음을 확인했습니다. 진심으로 축하합니다."
       },
       "links": [
         {
