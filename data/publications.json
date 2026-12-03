@@ -3,6 +3,13 @@
 
   "publications": [
     {
+      "title": "Conditional Utility of LLM-Generated Data Augmentation for Binary Sentiment Classification Across Multiple Languages",
+      "authors": "Jungyeol Ko, Haseung Ryu, Seongil Han and Paul D. Yoo",
+      "venue": "Nature Scientific Reports (Accepted)",
+      "year": 2026,
+      "tag": "SCIE Q1"
+    },
+    {
       "title": "Towards Interpretable and Context-Aware FX Forecasting: A Bayesian Graph Neural Network-Based Multi-Agent Framework",
       "authors": "Daeseung Park, Sumin Kim, Jiwon Choi, Yongseop Han, Seunghwan Baek and Seongil Han",
       "venue": "Journal of Intelligence and Information Systems",
