@@ -18,6 +18,27 @@
             "ko": "교내 기사"
           },
           "url": "https://www.suwon.ac.kr/index.html?menuno=2016&bbsno=1836&boardno=785&siteno=37&act=view"
+        },
+        {
+          "label": {
+            "en": "University Research Highlights",
+            "ko": "연구팀 성과"
+          },
+          "url": "https://www.suwon.ac.kr/index.html?menuno=2016&bbsno=1837&boardno=785&siteno=37&act=view"
+        },
+        {
+          "label": {
+            "en": "University Press Coverage",
+            "ko": "언론속의 수원대"
+          },
+          "url": "https://www.suwon.ac.kr/index.html?menuno=2017&bbsno=1237&boardno=786&siteno=37&act=view"
+        },
+        {
+          "label": {
+            "en": "Veritas Alpha",
+            "ko": "베리타스알파"
+          },
+          "url": "https://www.veritas-a.com/news/articleView.html?idxno=640869"
         }
       ],
       "people": {
